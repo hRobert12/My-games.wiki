@@ -1,4 +1,4 @@
-#Welcome to the My-games wiki!
+#Welcome to the My games wiki!
 
 ## Updates & use(s)
 Found in README.md.
