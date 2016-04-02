@@ -4,7 +4,7 @@
 
 ###Now
 
- - Add home screen
+ - ~~Add home screen~~
  - Bugfixing
  - Other things I can think of
 
@@ -12,4 +12,4 @@
 
 ###Later
 
- - Add game hub (Once I do get more games made)
+ - ~~Add game hub (Once I do get more games made)~~
