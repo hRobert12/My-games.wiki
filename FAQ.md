@@ -1,10 +1,7 @@
 Q: I open up your game and see this:
-```
-[P]lay
-[O]ptions
-[Q]uit
-Type your pick in lower-case
-```
+
+![Home](http://i.imgur.com/VLh5Tvw.png)
+
 A:Then type the letter in `[]` (In lower-case) to select your option
 
 Q: Can I sell your product?
